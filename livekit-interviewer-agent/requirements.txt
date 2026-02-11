@@ -1,0 +1,14 @@
+# LiveKit and voice agent dependencies
+livekit-agents[openai,silero,deepgram,cartesia,turn-detector]~=1.0
+
+# Cerebras SDK
+cerebras-cloud-sdk
+
+# Web scraping and PDF processing
+beautifulsoup4
+requests
+PyPDF2
+pdfplumber
+
+# Optional: for .env file support
+python-dotenv
